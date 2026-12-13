@@ -24,6 +24,10 @@ foreach ($products as $item) {
 }
 ```
 
+> **Maintained by [Codetiv](https://codetiv.cz/sluzby)**, an official Upgates partner.
+> We build, migrate and extend e-shops on Upgates, including custom modules and integrations.
+> [Upgates e-shop development →](https://codetiv.cz/sluzby)
+
 ## Installation
 
 ```bash
@@ -115,3 +119,14 @@ Resource checklist based on the official [API reference](https://docs.upgates.co
 - [x] VAT rates (DPH)
 - [x] Units (Jednotky)
 - [x] Document templates (Dokumenty)
+
+## Commercial support
+
+Need more than the SDK? At [Codetiv](https://codetiv.cz) we work only with Upgates. We can help with:
+
+- **Custom connectors**: ERP, accounting (Pohoda, Money S3), warehouses, marketplaces
+- **Custom modules** that extend Upgates beyond the built-in add-ons
+- **Migrations to Upgates** from Shoptet, WooCommerce, PrestaShop or custom platforms
+- **New e-shops on Upgates**, from design to launch
+
+📩 [info@codetiv.cz](mailto:info@codetiv.cz) · [codetiv.cz/sluzby](https://codetiv.cz/sluzby)
