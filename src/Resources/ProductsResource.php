@@ -49,9 +49,9 @@ final class ProductsResource extends BaseResource
         return $this->connector->send($request)->array('products', []);
     }
 
-    public function delete(?string $code = null, ?array $codes = null): array
+    public function delete(string ...$codes): array
     {
-        $request = new DeleteProductsRequest($code, $codes);
+        $request = new DeleteProductsRequest($codes);
 
         return $this->connector->send($request)->array('products', []);
     }

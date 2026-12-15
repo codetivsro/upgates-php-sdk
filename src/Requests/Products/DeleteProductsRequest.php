@@ -12,8 +12,7 @@ final class DeleteProductsRequest extends Request
     protected Method $method = Method::DELETE;
 
     public function __construct(
-        protected ?string $code = null,
-        protected ?array $codes = null,
+        protected array $codes,
     ) {
     }
 
@@ -25,8 +24,7 @@ final class DeleteProductsRequest extends Request
     protected function defaultQuery(): array
     {
         return [
-            'code' => $this->code,
-            'codes' => $this->codes ? implode(';', $this->codes) : null,
+            'codes' => implode(';', $this->codes),
         ];
     }
 }
